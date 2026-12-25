@@ -1,0 +1,5 @@
+/**:
+  ros__parameters:
+    use_sim_time: true
+    noktalar_x: [1.45, 2.55, 3.6, 2.55, 1.45]
+    noktalar_y: [0.0, 0.0, 0.5, 1.05, 1.05]
